@@ -1,5 +1,15 @@
 Welcome to the Tubastga wiki!
 
+2016.09.25: There is still activity on this project:) There is a lot of progress on issue of making the engine able to receive commands from several players at the same time. The engine is now able to move several pieces at the same time.
+Of course the re-work was much bigger than I though:) The changes has been considerable throughout the engine, the Server API, the Remote Server API, the Lua interface the tests and the example game. The Client and GUI of course needed changes. The Client GUI logic was not a pretty part of the code, so during this re-work I have put some more love in the GUI-logic, in order to make it a bit simpler to find your way through it.
+
+The game-content has not had any progress. I have a small idea to ask the Wesnoth project if I am allowed to use their graphics. I have seen posts in their forums that this might be possible if you are open source and not earning money etc.
+
+I have moved from Subversion on my work - even if no-one asked for it :)  just found that the re-work mentioned did change the file names, folder structure and so on. Trying to work in Subversion, and then in the last minute put this into Git would be messy.
+
+The new variant is not available in GitHub yet. I hope to release a version during the autumn.
+
+
 2016.07.08: I am slowly re-working the engine/game. 
 During the development I found that the gameplay in the current variant feels very slow. The turn-by-turn gameplay and the fact that the player have to move the piece one by one feels very dull. Even if I at the start actually had a game of the type "civilization" or "colonization" in mind - apparently after really trying this on my own game, that did not feel like an enjoyable game experience. The variant I am working on now, makes it possible for the game to receive commands to pieces at the same time from several players. The game will be able to execute several commands at the same time.
 
