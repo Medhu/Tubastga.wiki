@@ -1,4 +1,5 @@
 Welcome to the Tubastga wiki!
+2016.10.20: I have now committed the new version of the engine and the demo game.
 
 2016.09.25: There is still activity on this project:) There is a lot of progress on issue of making the engine able to receive commands from several players at the same time. The engine is now able to move several pieces at the same time.
 Of course the re-work was much bigger than I though:) The changes has been considerable throughout the engine, the Server API, the Remote Server API, the Lua interface the tests and the example game. The Client and GUI of course needed changes. The Client GUI logic was not a pretty part of the code, so during this re-work I have put some more love in the GUI-logic, in order to make it a bit simpler to find your way through it.
