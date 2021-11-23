@@ -1,5 +1,7 @@
 Welcome to the Tubastga wiki!
 
+2021.11.23: Added the development branch to the git remote. Working on several different things. 1) Control of pieces is changed a bit 2) working on an Editor to be able to draw maps.
+
 2017.01.14: I'm have been working on the GUI of the game. I have started to use the graphical resources in www.wesnoth.org - I posted a question in their forum - but it seems that this project allows other projects to user their graphics (through the conditions of GPL). I have achieved that the map now uses Wesnoth graphics. I am currently working on adjusting the "select piece" and "select patch" solutions. It is taking a bit of time for me because this is done between so many other things. When this is done the game should be a lot more appealing. I do not now when this will be committed too GitHub.
 
 2016.10.20: I have now committed the new version of the engine and the demo game.
